@@ -1,14 +1,16 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
-
 const profileData = {
   name: "Aikantic Maitra",
-  githubUsername: "Aikanticmaitra2980",
-  leetcodeUsername: "oEq8mbvzU6",
-  githubUrl: "https://github.com/Aikanticmaitra2980",
-  leetcodeUrl: "https://leetcode.com/u/oEq8mbvzU6/",
+  githubUsername: "Red-1610",
+  leetcodeUsername: "AikanticRED616",
+  codeforcesUsername: "aikantic_2980",
+  hackerrankUsername: "Aikantic2980",
+  githubUrl: "https://github.com/Red-1610",
+  leetcodeUrl: "https://leetcode.com/u/AikanticRED616/",
+  codeforcesUrl: "https://codeforces.com/profile/aikantic_2980",
+  hackerrankUrl: "https://www.hackerrank.com/profile/Aikantic2980",
 };
 
 // Custom SVG Icons to avoid import dependency issues
@@ -76,22 +78,52 @@ export default function Home() {
 
   const projects = [
     {
-      title: "Algorithmic Complexity Visualizer",
-      description: "Interactive visualizer illustrating computational sorting, searching, and pathfinding models.",
-      tags: ["React", "TypeScript", "Tailwind CSS", "Canvas API"],
-      link: profileData.githubUrl
+      title: "RedAI",
+      description: "Full-stack local LLM inference platform with PyTorch and Hugging Face Transformers for CUDA/MPS acceleration.",
+      tags: ["TypeScript", "PyTorch", "Transformers", "Local LLM"],
+      link: "https://github.com/Red-1610/RedAI",
+      proof: "Public repository",
+      type: "AI Platform"
     },
     {
-      title: "Clean Portfolio Template",
-      description: "A gorgeous, high-performance Next.js developer portfolio with automated CI/CD pipeline integration.",
-      tags: ["Next.js", "TailwindCSS v4", "Lucide SVG"],
-      link: profileData.githubUrl
+      title: "GPWI",
+      description: "FastAPI geospatial weather interpolation engine using Gaussian Process Regression, OpenStreetMap, and GeoJSON grids.",
+      tags: ["Python", "FastAPI", "Scikit-Learn", "GeoJSON"],
+      link: "https://github.com/Red-1610/GPWI",
+      proof: "Public repository",
+      type: "Machine Learning"
     },
     {
-      title: "Sub-microsecond API Gateway",
-      description: "Low-latency message broker optimized for high-throughput microservices communications.",
-      tags: ["Go", "gRPC", "Redis", "Docker"],
-      link: profileData.githubUrl
+      title: "Specguard",
+      description: "AI-assisted code change impact and blast-radius engine that uses Python AST parsing and Amazon Bedrock.",
+      tags: ["Python", "TypeScript", "AST", "AWS Bedrock"],
+      link: "https://github.com/Red-1610/Specguard",
+      proof: "Public repository",
+      type: "Developer Tools"
+    },
+    {
+      title: "LokSabha Civic AI",
+      description: "News broadcast agent built around civic information workflows and automated AI-driven reporting.",
+      tags: ["Python", "AI Agents", "Civic Tech"],
+      link: "https://github.com/Red-1610/LokSabha-Civic-AI",
+      proof: "Public repository",
+      type: "Applied AI"
+    },
+    {
+      title: "The Minimalist",
+      description: "Cognitive alignment and behavioral analytics engine using Scikit-Learn, Streamlit, and Firebase.",
+      tags: ["Python", "Streamlit", "Scikit-Learn", "Firebase"],
+      link: "https://github.com/Red-1610/The-Minimalist",
+      proof: "Public repository",
+      type: "Analytics"
+    },
+    {
+      title: "Aikantic DSA",
+      description: "Growing collection of LeetCode solutions and interview-focused data structures and algorithms practice.",
+      tags: ["C++", "Data Structures", "Algorithms", "LeetCode"],
+      link: "https://github.com/Red-1610/Aikantic_DSA",
+      proof: "Verified code history",
+      type: "Competitive Coding"
     }
   ];
 
@@ -148,7 +180,7 @@ export default function Home() {
             Available for exciting roles
           </div>
           <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight bg-gradient-to-r from-white via-zinc-100 to-zinc-400 bg-clip-text text-transparent">
-            Hey, I'm {profileData.name}
+            Hey, I&apos;m {profileData.name}
           </h1>
           <p className="text-lg md:text-xl text-zinc-400 leading-relaxed font-normal">
             A software developer and passionate competitive programmer. I enjoy breaking down hard algorithm challenges, designing clean UI architecture, and writing high-efficiency code.
@@ -229,6 +261,14 @@ export default function Home() {
                     <div>
                       <h4 className="text-zinc-400 text-xs font-semibold uppercase tracking-wider">LeetCode User</h4>
                       <p className="text-white text-lg font-bold">@{profileData.leetcodeUsername}</p>
+                    </div>
+                    <div>
+                      <h4 className="text-zinc-400 text-xs font-semibold uppercase tracking-wider">Codeforces</h4>
+                      <p className="text-white text-lg font-bold">@{profileData.codeforcesUsername}</p>
+                    </div>
+                    <div>
+                      <h4 className="text-zinc-400 text-xs font-semibold uppercase tracking-wider">HackerRank</h4>
+                      <p className="text-white text-lg font-bold">@{profileData.hackerrankUsername}</p>
                     </div>
                     <div className="px-4 py-2 rounded-xl bg-purple-500/10 border border-purple-500/20 text-purple-400 text-xs font-bold">
                       Competitive Coder
@@ -325,6 +365,50 @@ export default function Home() {
                 className="w-full rounded-xl"
               />
             </div>
+
+            {/* Codeforces Stats Card */}
+            <a
+              href={profileData.codeforcesUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="p-5 rounded-2xl border border-zinc-800/80 bg-zinc-900/20 backdrop-blur-sm hover:border-zinc-700/80 transition-colors group"
+            >
+              <div className="flex items-center justify-between mb-4">
+                <span className="text-sm font-semibold text-zinc-300">Codeforces</span>
+                <span className="text-xs text-zinc-500 group-hover:text-zinc-300 flex items-center gap-1">
+                  View Profile <Icons.ExternalLink />
+                </span>
+              </div>
+              <div className="flex items-center justify-between rounded-xl border border-zinc-800/60 bg-zinc-950/40 px-5 py-6">
+                <div>
+                  <p className="text-zinc-500 text-xs uppercase tracking-wider">Handle</p>
+                  <p className="text-white text-xl font-bold mt-1">@{profileData.codeforcesUsername}</p>
+                </div>
+                <span className="text-cyan-400 text-sm font-semibold">CF Profile</span>
+              </div>
+            </a>
+
+            {/* HackerRank Stats Card */}
+            <a
+              href={profileData.hackerrankUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="p-5 rounded-2xl border border-zinc-800/80 bg-zinc-900/20 backdrop-blur-sm hover:border-zinc-700/80 transition-colors group"
+            >
+              <div className="flex items-center justify-between mb-4">
+                <span className="text-sm font-semibold text-zinc-300">HackerRank</span>
+                <span className="text-xs text-zinc-500 group-hover:text-zinc-300 flex items-center gap-1">
+                  View Profile <Icons.ExternalLink />
+                </span>
+              </div>
+              <div className="flex items-center justify-between rounded-xl border border-zinc-800/60 bg-zinc-950/40 px-5 py-6">
+                <div>
+                  <p className="text-zinc-500 text-xs uppercase tracking-wider">Username</p>
+                  <p className="text-white text-xl font-bold mt-1">@{profileData.hackerrankUsername}</p>
+                </div>
+                <span className="text-emerald-400 text-sm font-semibold">HR Profile</span>
+              </div>
+            </a>
           </div>
         </section>
 
@@ -332,8 +416,12 @@ export default function Home() {
         <section className="flex flex-col gap-8">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div>
-              <h2 className="text-3xl font-extrabold tracking-tight text-white">Featured Work</h2>
-              <p className="text-zinc-400 text-sm mt-1">A curated collection of research, tools, and side projects.</p>
+              <div className="flex items-center gap-2 mb-2">
+                <span className="w-2 h-2 rounded-full bg-cyan-400" />
+                <span className="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-400">Proof of work</span>
+              </div>
+              <h2 className="text-3xl font-extrabold tracking-tight text-white">Selected Projects</h2>
+              <p className="text-zinc-400 text-sm mt-1">Real repositories demonstrating applied engineering, AI, and algorithms.</p>
             </div>
             <a
               href={profileData.githubUrl}
@@ -346,32 +434,46 @@ export default function Home() {
             </a>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {projects.map((proj, idx) => (
               <a
                 key={idx}
                 href={proj.link}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group p-6 rounded-2xl border border-zinc-800/60 bg-zinc-900/10 hover:bg-zinc-900/30 hover:border-zinc-700 transition-all duration-300 flex flex-col justify-between"
+                className="group p-6 rounded-2xl border border-zinc-800/60 bg-zinc-900/10 hover:bg-zinc-900/30 hover:border-cyan-500/40 transition-all duration-300 flex flex-col justify-between"
               >
                 <div>
-                  <div className="w-10 h-10 rounded-xl bg-zinc-900 flex items-center justify-center group-hover:scale-105 transition-transform duration-300 border border-zinc-800 text-zinc-300">
-                    {idx === 0 ? <Icons.Code /> : idx === 1 ? <Icons.Cpu /> : <Icons.Globe />}
+                  <div className="flex items-center justify-between gap-4">
+                    <div className="w-10 h-10 rounded-xl bg-zinc-900 flex items-center justify-center group-hover:scale-105 transition-transform duration-300 border border-zinc-800 text-cyan-400">
+                      {idx === 0 ? <Icons.Code /> : idx === 1 ? <Icons.Globe /> : idx === 2 ? <Icons.Terminal /> : <Icons.Cpu />}
+                    </div>
+                    <span className="px-2.5 py-1 rounded-full border border-emerald-500/20 bg-emerald-500/5 text-[10px] font-semibold uppercase tracking-wider text-emerald-400">
+                      {proj.proof}
+                    </span>
                   </div>
-                  <h3 className="text-lg font-bold text-white mt-4 group-hover:text-cyan-400 transition-colors">
+                  <p className="mt-5 text-[10px] font-semibold uppercase tracking-[0.16em] text-zinc-500">{proj.type}</p>
+                  <h3 className="text-xl font-bold text-white mt-1 group-hover:text-cyan-400 transition-colors">
                     {proj.title}
                   </h3>
-                  <p className="text-zinc-400 text-sm mt-2 leading-relaxed">
+                  <p className="text-zinc-400 text-sm mt-3 leading-relaxed">
                     {proj.description}
                   </p>
                 </div>
-                <div className="flex flex-wrap gap-2 mt-6">
-                  {proj.tags.map((tag, tIdx) => (
-                    <span key={tIdx} className="px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-zinc-800/80 text-zinc-300 border border-zinc-800">
-                      {tag}
+                <div className="mt-6 pt-4 border-t border-zinc-800/60">
+                  <div className="flex flex-wrap gap-2">
+                    {proj.tags.map((tag, tIdx) => (
+                      <span key={tIdx} className="px-2.5 py-1 rounded-full text-[10px] font-semibold bg-zinc-800/80 text-zinc-300 border border-zinc-800">
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                  <div className="mt-4 flex items-center justify-between text-xs">
+                    <span className="text-zinc-500">View source</span>
+                    <span className="text-cyan-400 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                      GitHub <Icons.ExternalLink />
                     </span>
-                  ))}
+                  </div>
                 </div>
               </a>
             ))}
@@ -382,9 +484,9 @@ export default function Home() {
         <section id="contact" className="rounded-3xl border border-zinc-800/80 bg-gradient-to-b from-zinc-900/40 to-zinc-950/20 p-8 md:p-12 flex flex-col md:flex-row items-center justify-between gap-8 relative overflow-hidden">
           <div className="absolute inset-0 bg-gradient-to-r from-cyan-500/5 to-purple-500/5 opacity-50" />
           <div className="relative z-10 flex flex-col gap-3 max-w-lg">
-            <h2 className="text-3xl font-extrabold tracking-tight text-white">Let's build something beautiful</h2>
+            <h2 className="text-3xl font-extrabold tracking-tight text-white">Let&apos;s build something beautiful</h2>
             <p className="text-zinc-400 text-sm leading-relaxed">
-              Have an opening, a freelance project, or just want to chat about algorithms? I'm always open to connecting and discussing technical ideas.
+              Have an opening, a freelance project, or just want to chat about algorithms? I&apos;m always open to connecting and discussing technical ideas.
             </p>
           </div>
           <div className="relative z-10 flex flex-col sm:flex-row gap-4 w-full md:w-auto">
